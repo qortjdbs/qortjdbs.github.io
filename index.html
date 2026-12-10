@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Seoyun Baek — ML & CV Researcher</title>
+  <title>Seoyun Baek — Computer Vision &amp; Generative Models</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
@@ -414,6 +414,11 @@
       .tl-right::before { display: none; }
       nav .nav-links { display: none; }
     }
+    /* ── CV alignment tweaks ── */
+    .projects-grid { grid-template-columns: 1fr !important; }
+    .proj-card .tl-bullets li { font-size: 0.87rem; }
+    .edu-note { margin-top: 6px; }
+    .tl-bullets a { word-break: break-all; }
   </style>
 </head>
 <body>
@@ -423,11 +428,11 @@
   <div class="nav-inner">
     <span class="nav-logo">Seoyun Baek</span>
     <ul class="nav-links">
-      <li><a href="#about">About</a></li>
+      <li><a href="#about">Education</a></li>
       <li><a href="#experience">Experience</a></li>
-      <li><a href="#publications">Papers</a></li>
+      <li><a href="#awards">Honors</a></li>
       <li><a href="#projects">Projects</a></li>
-      <li><a href="#awards">Awards</a></li>
+      <li><a href="#activities">Activities</a></li>
       <li><a href="#skills">Skills</a></li>
     </ul>
   </div>
@@ -441,14 +446,12 @@
     <div class="hero-text">
       <div class="badge">
         <span class="badge-dot"></span>
-        Research Intern @ KAIST VL Lab
+        Research Intern @ VL Lab
       </div>
       <h1>Seoyun<br /><span>Baek</span></h1>
       <p class="bio">
-        Undergraduate at <strong>KAIST Industrial &amp; Systems Engineering</strong>,
-        researching <strong>Computer Vision</strong> under Prof. Seunghoon Hong.
-        Interested in machine learning systems that generalize — from visual perception
-        to decision-making under uncertainty.
+        Undergraduate at <strong>KAIST Industrial &amp; Systems Engineering</strong>.<br />
+        Research Interest: <strong>Computer Vision, Generative Models</strong>.
       </p>
       <div class="hero-cta">
         <a href="mailto:ican0534@kaist.ac.kr" class="btn btn-primary">
@@ -471,16 +474,16 @@
 <div class="stats">
   <div class="stats-inner">
     <div class="reveal">
-      <div class="stat-num">2</div>
-      <div class="stat-label">Publications</div>
-    </div>
-    <div class="reveal">
-      <div class="stat-num">5+</div>
-      <div class="stat-label">Awards &amp; Honors</div>
+      <div class="stat-num">ROND</div>
+      <div class="stat-label">Officer Candidate, 13th Cohort</div>
     </div>
     <div class="reveal">
       <div class="stat-num">3</div>
-      <div class="stat-label">Research Projects</div>
+      <div class="stat-label">Selected Honors &amp; Awards</div>
+    </div>
+    <div class="reveal">
+      <div class="stat-num">3</div>
+      <div class="stat-label">Selected Projects</div>
     </div>
     <div class="reveal">
       <div class="stat-num">ISEF</div>
@@ -493,7 +496,7 @@
 <section id="about">
   <div class="section-inner">
     <p class="section-label reveal">Education</p>
-    <h2 class="section-title reveal">Academic Background</h2>
+    <h2 class="section-title reveal">Education</h2>
     <div class="edu-list">
       <div class="edu-card reveal">
         <div>
@@ -506,6 +509,7 @@
         <div>
           <div class="edu-inst">Korean Minjok Leadership Academy</div>
           <div class="edu-deg">High School Diploma &nbsp;·&nbsp; Gangwon-do, South Korea</div>
+          <div class="edu-deg edu-note">President of Student Council · President of Department of Student Guidance · President of DEFCON (Computer Science Club)</div>
         </div>
         <div class="edu-date">Mar 2022 – Feb 2025</div>
       </div>
@@ -515,34 +519,45 @@
 
 <div class="divider"></div>
 
-<!-- ── Experience ── -->
+<!-- ── Work Experiences ── -->
 <section id="experience">
   <div class="section-inner">
     <p class="section-label reveal">Work</p>
-    <h2 class="section-title reveal">Experience</h2>
+    <h2 class="section-title reveal">Work Experiences</h2>
     <div class="timeline">
-
+      <div class="tl-item reveal">
+        <div class="tl-date">Dec 2026 – Present</div>
+        <div class="tl-right">
+          <div class="tl-title">Officer Candidate</div>
+          <div class="tl-org">Ministry of National Defense, Republic of Korea</div>
+          <ul class="tl-bullets">
+            <li>Research Officers for National Defense (ROND), 13th Cohort</li>
+            <li>Selected through a nationwide competitive process by the Ministry of Science and ICT &amp; Ministry of National Defense for the Electrical, Electronic, Computer &amp; AI division.</li>
+            <li>To be commissioned as a Second Lieutenant in Jun 2029 and serve as a defense R&amp;D officer until discharge as a First Lieutenant in May 2032.</li>
+          </ul>
+        </div>
+      </div>
       <div class="tl-item reveal">
         <div class="tl-date">Jun 2026 – Present</div>
         <div class="tl-right">
-          <div class="tl-title">Research Intern</div>
-          <div class="tl-org">Vision and Learning Laboratory @ KAIST CS</div>
+          <div class="tl-title">Research Intern @ VL Lab</div>
+          <div class="tl-org">Korea Advanced Institute of Science &amp; Technology (KAIST), Daejeon, South Korea</div>
           <ul class="tl-bullets">
-            <li>Researching Computer Vision under the supervision of Prof. Seunghoon Hong.</li>
+            <li>Vision and Learning Laboratory (VL), School of Computing.</li>
+            <li>Researching Generative Model &amp; Representation Learning under the supervision of Prof. Seunghoon Hong.</li>
           </ul>
         </div>
       </div>
-
       <div class="tl-item reveal">
         <div class="tl-date">Mar 2025 – Jul 2025</div>
         <div class="tl-right">
-          <div class="tl-title">Research Intern, Software Department</div>
-          <div class="tl-org">PeoplesLeague</div>
+          <div class="tl-title">Researcher, Software Department</div>
+          <div class="tl-org">PeoplesLeague, Daejeon, South Korea</div>
           <ul class="tl-bullets">
-            <li>Organized and led a data labeling team for a cooking-robot segmentation model dataset.</li>
-            <li>Developed a real-time segmentation model identifying safety-critical objects (pots, ingredients, oil, operators).</li>
-            <li>Designed a custom metric penalizing consecutive misclassifications of high-risk classes.</li>
-            <li>Achieved ≥95% safety-compliant frames with max consecutive errors under 10 frames (&lt;2s).</li>
+            <li>Organized and led a data labeling team to build a high-quality annotated dataset for training the cooking-robot segmentation model.</li>
+            <li>Developed a segmentation model for cooking robots to accurately identify safety-critical objects (pots, ingredients, oil, and human operators) in real-time.</li>
+            <li>Designed a custom evaluation metric to prevent real-world hazards by penalizing consecutive misclassifications of high-risk classes.</li>
+            <li>Optimized the model based on the custom metric, achieving ≥95% safety-compliant frames and limiting maximum consecutive errors to under 10 frames (&lt;2 seconds).</li>
           </ul>
         </div>
       </div>
@@ -553,33 +568,33 @@
 
 <div class="divider"></div>
 
-<!-- ── Publications ── -->
-<section id="publications">
+<!-- ── Selected Honors and Awards ── -->
+<section id="awards">
   <div class="section-inner">
-    <p class="section-label reveal">Research</p>
-    <h2 class="section-title reveal">Publications</h2>
-    <div class="pub-list">
-
-      <div class="pub-card reveal">
-        <div class="pub-num">01</div>
-        <div class="pub-body">
-          <div class="pub-title">"Dynamic Asset Allocation with Markowitz Theory and Proximal Policy Optimization"</div>
-          <div class="pub-meta">
-            <strong>Seoyun Baek</strong> (2024) &nbsp;·&nbsp;
-            <em>KNOWLEDGE TO LEAD</em> (ISSN: 2765-0626), Vol. 5, No. 1, pp. 17–22
-          </div>
-        </div>
+    <p class="section-label reveal">Recognition</p>
+    <h2 class="section-title reveal">Selected Honors and Awards</h2>
+    <div class="awards-grid">
+      <div class="award-card reveal">
+        <div class="award-icon">🌏</div>
+        <div class="award-title">Finalist, International Science &amp; Engineering Fair (ISEF)</div>
+        <div class="award-org">Regeneron &amp; Society for Science</div>
+        <div class="award-detail-text">Selected as representative of South Korea; Project Category: Embedded Systems (Sponsored by HP)</div>
+        <div class="award-date-tag">May 2024</div>
       </div>
-
-      <div class="pub-card reveal">
-        <div class="pub-num">02</div>
-        <div class="pub-body">
-          <div class="pub-title">"Emotion Recognition Device for Visually Impaired"</div>
-          <div class="pub-meta">
-            <strong>Seoyun Baek</strong>, Jungwoo Brian Kim, Jihoon Oh (2024) &nbsp;·&nbsp;
-            <em>International Journal of STEAM</em>, Vol. 15, No. 1, pp. 80–83
-          </div>
-        </div>
+      <div class="award-card reveal">
+        <div class="award-icon">🥇</div>
+        <div class="award-title">Gold Medal, Korea Science &amp; Engineering Fair (KSEF)</div>
+        <div class="award-org">KSS</div>
+        <div class="award-detail-text">1st place among 300+ papers submitted nationwide; Project Category: Invention (Convergence Science)</div>
+        <div class="award-date-tag">Feb 2024</div>
+      </div>
+      <div class="award-card reveal">
+        <div class="award-icon">🏆</div>
+        <div class="award-title">Grand Award, KISTI &amp; UNIST Supercomputing Challenge</div>
+        <div class="award-org">KISTI &amp; UNIST</div>
+        <div class="award-detail-text">1st place among 298 teams nationwide, participated as a team leader</div>
+        <div class="award-detail-text">Parallelized a ray-tracing algorithm and developed a gender-classification vision model.</div>
+        <div class="award-date-tag">Jul 2023</div>
       </div>
 
     </div>
@@ -588,67 +603,46 @@
 
 <div class="divider"></div>
 
-<!-- ── Projects ── -->
+<!-- ── Selected Projects ── -->
 <section id="projects">
   <div class="section-inner">
     <p class="section-label reveal">Portfolio</p>
     <h2 class="section-title reveal">Selected Projects</h2>
     <div class="projects-grid">
-
       <div class="proj-card reveal">
         <div class="proj-header">
-          <div class="proj-title">KAIST-POSTECH-UNIST Data Science Competition</div>
-          <div class="proj-year">2025</div>
+          <div class="proj-title">5th KAIST-POSTECH-UNIST Data Science Competition (Sponsored by Hankook Tire)</div>
+          <div class="proj-year">Nov 2025 – Dec 2025</div>
         </div>
-        <div class="proj-desc">
-          Built an ML pipeline on FEM simulation data to predict tire manufacturing defects.
-          Engineered custom features (Target-Aware Correlation Drop, MDFlag) and optimized
-          a weighted TabPFN + Random Forest ensemble on a 15% imbalanced dataset.
-          Designed a profit-maximizing decision algorithm (Good: +100, Defect: −2000).
-        </div>
-        <div class="proj-tags">
-          <span class="tag">TabPFN</span>
-          <span class="tag">Random Forest</span>
-          <span class="tag">Feature Eng.</span>
-          <span class="tag">Imbalanced Data</span>
-        </div>
+        <ul class="tl-bullets">
+            <li>Developed a machine learning pipeline using Finite Element Method (FEM) simulation and design specification data to predict tire manufacturing defects and optimize test production strategies.</li>
+            <li>Engineered custom features, including Target-Aware Correlation Drop and Mean-Difference Flags (MDFlag), and extracted structural statistics (e.g., pressure gradients) from complex 2D FEM data to isolate defect signals.</li>
+            <li>Optimized predictive stability on a highly imbalanced dataset (Defect ratio ~15%) by implementing a weighted ensemble model combining TabPFN (neural network for tabular data) and Random Forest.</li>
+            <li>Designed a profit-maximizing decision algorithm based on break-even analysis (Good: +100, Defect: −2000) to strictly penalize false negatives, strategically selecting the top 200 optimal tires to maximize Total Net Profit.</li>
+        </ul>
       </div>
-
       <div class="proj-card reveal">
         <div class="proj-header">
-          <div class="proj-title">Dynamic Asset Allocation — Markowitz + PPO Ensemble</div>
-          <div class="proj-year">2024</div>
+          <div class="proj-title">Dynamic Asset Allocation with Markowitz Theory and Proximal Policy Optimization</div>
+          <div class="proj-year">Jun 2024 – Oct 2024</div>
         </div>
-        <div class="proj-desc">
-          Reduced RL volatility by ensembling MVO and PPO asset distribution weights.
-          Backtested on 10 years of S&amp;P 500 data; outperformed standalone Markowitz
-          by 168% and PPO-only by 336% in cumulative return.
-          Maximized both Sharpe and Sortino ratios vs. baselines.
-        </div>
-        <div class="proj-tags">
-          <span class="tag">Reinforcement Learning</span>
-          <span class="tag">Finance</span>
-          <span class="tag">PPO</span>
-          <span class="tag">MVO</span>
-        </div>
+        <ul class="tl-bullets">
+            <li>Addressed the high initial volatility and risk of standalone reinforcement learning models by implementing an ensemble technique that computes a weighted average of MVO and PPO asset distribution weights.</li>
+            <li>Conducted backtesting using 10 years of S&amp;P 500 market data, achieving a cumulative return that outperformed the standalone Markowitz portfolio by 168% and the PPO-only portfolio by 336%.</li>
+            <li>Demonstrated superior risk-adjusted performance and robust risk management by maximizing both the Sharpe and Sortino ratios compared to traditional baseline models.</li>
+        </ul>
       </div>
-
       <div class="proj-card reveal">
         <div class="proj-header">
-          <div class="proj-title">Emotion Recognition Wearable for Visually Impaired</div>
-          <div class="proj-year">2023–24</div>
+          <div class="proj-title">Emotion Recognition Device for Visually Impaired</div>
+          <div class="proj-year">Sep 2023 – Sep 2024</div>
         </div>
-        <div class="proj-desc">
-          Glasses-shaped wearable conveying emotions via vibration.
-          98.55% FER accuracy (Xception) and 97.25% SER accuracy (Conv1D + LSTM).
-          Real-time BLE communication with ESP32, controlled by a Flutter app.
-        </div>
-        <div class="proj-tags">
-          <span class="tag">Multimodal DL</span>
-          <span class="tag">Flutter</span>
-          <span class="tag">ESP32</span>
-          <span class="tag">Embedded</span>
-        </div>
+        <ul class="tl-bullets">
+            <li>Engineered a hands-free, glasses-shaped wearable device designed to assist visually impaired individuals by conveying conversational emotions through a custom-coded vibration sensor.</li>
+            <li>Developed deep learning-based multimodal emotion recognition algorithms, achieving 98.55% accuracy in Facial Expression Recognition (FER) using the Xception model and 97.25% in Speech Emotion Recognition (SER) via Conv1D and LSTM.</li>
+            <li>Implemented an ESP32 microcontroller for real-time hardware activation via Bluetooth Low Energy (BLE) communication, controlled by a custom-built Flutter mobile application.</li>
+            <li>Designed an emotion integration logic that categorizes extracted emotions into positive, negative, and neutral states, cross-validating facial and audio inputs to ensure accurate and refined vibration feedback.</li>
+        </ul>
       </div>
 
     </div>
@@ -657,51 +651,54 @@
 
 <div class="divider"></div>
 
-<!-- ── Awards ── -->
-<section id="awards">
+<!-- ── Extracurricular Activities and Leadership ── -->
+<section id="activities">
   <div class="section-inner">
-    <p class="section-label reveal">Recognition</p>
-    <h2 class="section-title reveal">Honors &amp; Awards</h2>
-    <div class="awards-grid">
-
-      <div class="award-card reveal">
-        <div class="award-icon">🏆</div>
-        <div class="award-title">Grand Prize — KISTI &amp; UNIST Supercomputing Challenge</div>
-        <div class="award-org">KISTI &amp; UNIST</div>
-        <div class="award-detail-text">1st place among 298 teams nationwide · Team leader</div>
-        <div class="award-date-tag">Jul 2023</div>
+    <p class="section-label reveal">Leadership</p>
+    <h2 class="section-title reveal">Extracurricular Activities and Leadership</h2>
+    <div class="timeline">
+      <div class="tl-item reveal">
+        <div class="tl-date">Mar 2026 – Present</div>
+        <div class="tl-right">
+          <div class="tl-title">Representative</div>
+          <div class="tl-org">Department of Industrial &amp; Systems Engineering, KAIST</div>
+          <ul class="tl-bullets">
+            <li>Directing internal and external departmental policies and overseeing overall student operations and initiatives.</li>
+          </ul>
+        </div>
       </div>
-
-      <div class="award-card reveal">
-        <div class="award-icon">🥇</div>
-        <div class="award-title">Gold Medal — Korea Science &amp; Engineering Fair</div>
-        <div class="award-org">KSS</div>
-        <div class="award-detail-text">1st place among 300+ papers nationwide</div>
-        <div class="award-date-tag">Feb 2024</div>
+      <div class="tl-item reveal">
+        <div class="tl-date">Nov 2025 – Nov 2026</div>
+        <div class="tl-right">
+          <div class="tl-title">Executive Director of General Affairs</div>
+          <div class="tl-org">VOK (KAIST Broadcasting System), KAIST</div>
+          <ul class="tl-bullets">
+            <li>Managed entire financial operations, budget planning, and accounting processes for the organization.</li>
+            <li>Assisted the President with executive decision-making and overall station administration.</li>
+          </ul>
+        </div>
       </div>
-
-      <div class="award-card reveal">
-        <div class="award-icon">🌏</div>
-        <div class="award-title">Finalist — International Science &amp; Engineering Fair (ISEF)</div>
-        <div class="award-org">Regeneron &amp; Society for Science</div>
-        <div class="award-detail-text">Selected as representative of South Korea</div>
-        <div class="award-date-tag">May 2024</div>
+      <div class="tl-item reveal">
+        <div class="tl-date">Mar 2025 – Nov 2026</div>
+        <div class="tl-right">
+          <div class="tl-title">Announcer</div>
+          <div class="tl-org">VOK (KAIST Broadcasting System), KAIST</div>
+          <ul class="tl-bullets">
+            <li>Anchored campus news and radio programs, and moderated major university festivals and events.</li>
+            <li>Completed professional announcing training.</li>
+          </ul>
+        </div>
       </div>
-
-      <div class="award-card reveal">
-        <div class="award-icon">💡</div>
-        <div class="award-title">4th Industrial Revolution POWER KOREA Scholarship</div>
-        <div class="award-org">National Assembly of Korea</div>
-        <div class="award-detail-text">Scholarship for Talented</div>
-        <div class="award-date-tag">Aug 2024</div>
-      </div>
-
-      <div class="award-card reveal">
-        <div class="award-icon">🎖️</div>
-        <div class="award-title">3rd Prize — International Youth Research Paper Competition</div>
-        <div class="award-org">HOBY</div>
-        <div class="award-detail-text">Among 300+ papers submitted worldwide</div>
-        <div class="award-date-tag">Sep 2024</div>
+      <div class="tl-item reveal">
+        <div class="tl-date">Feb 2025</div>
+        <div class="tl-right">
+          <div class="tl-title">Freshman Representative Speaker</div>
+          <div class="tl-org">Entrance Ceremony, KAIST</div>
+          <ul class="tl-bullets">
+            <li>Delivered the freshman representative speech on behalf of 800 incoming undergraduate students at the 2025 KAIST Entrance Ceremony.</li>
+            <li><a href="https://drive.google.com/file/d/1h14jmnJU6mmQ-nee50IOw6up1jisG33O/view" target="_blank" rel="noopener" style="color:var(--accent);">https://drive.google.com/file/d/1h14jmnJU6mmQ-nee50IOw6up1jisG33O/view</a></li>
+          </ul>
+        </div>
       </div>
 
     </div>
@@ -710,15 +707,14 @@
 
 <div class="divider"></div>
 
-<!-- ── Skills ── -->
+<!-- ── Skills Summary ── -->
 <section id="skills">
   <div class="section-inner">
     <p class="section-label reveal">Toolkit</p>
-    <h2 class="section-title reveal">Skills</h2>
+    <h2 class="section-title reveal">Skills Summary</h2>
     <div class="skills-grid">
-
       <div class="skill-card reveal">
-        <div class="skill-card-label">Languages</div>
+        <div class="skill-card-label">Programming Languages</div>
         <div class="skill-chips">
           <span class="chip">Python</span>
           <span class="chip">C</span>
@@ -726,9 +722,8 @@
           <span class="chip">Java</span>
         </div>
       </div>
-
       <div class="skill-card reveal">
-        <div class="skill-card-label">Frameworks &amp; Tools</div>
+        <div class="skill-card-label">Frameworks/Tools</div>
         <div class="skill-chips">
           <span class="chip">PyTorch</span>
           <span class="chip">TensorFlow</span>
@@ -739,7 +734,6 @@
           <span class="chip">Seaborn</span>
         </div>
       </div>
-
       <div class="skill-card reveal">
         <div class="skill-card-label">Hardware</div>
         <div class="skill-chips">
@@ -748,9 +742,8 @@
           <span class="chip">ESP32</span>
         </div>
       </div>
-
       <div class="skill-card reveal">
-        <div class="skill-card-label">Human Languages</div>
+        <div class="skill-card-label">Languages</div>
         <div class="skill-chips">
           <span class="chip">Korean (Native)</span>
           <span class="chip">English (Fluent)</span>
@@ -765,7 +758,7 @@
 <footer>
   <div class="footer-inner">
     <div class="footer-name">Seoyun Baek</div>
-    <p style="font-size:.85rem;color:var(--muted);">KAIST · Machine Learning &amp; Computer Vision</p>
+    <p style="font-size:.85rem;color:var(--muted);">KAIST · Computer Vision &amp; Generative Models</p>
     <div class="footer-links">
       <a href="mailto:ican0534@kaist.ac.kr">ican0534@kaist.ac.kr</a>
       <a href="mailto:bsy2430735@gmail.com">bsy2430735@gmail.com</a>
